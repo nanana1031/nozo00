@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ノゾコード</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  background: linear-gradient(
+    180deg,
+    #c9f1f7,
+    #e9fbfc
+  );
+  color: #477f8d;
+  text-align: center;
+}
+
+.container {
+  width: 100%;
+  padding: 30px 20px;
+}
+
+h1 {
+  font-size: 29px;
+  margin-bottom: 35px;
+  letter-spacing: 2px;
+}
+
+.message {
+  font-size: 17px;
+  margin: 25px 0;
+}
+
+.ar-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 38px;
+  border-radius: 50px;
+  background: white;
+  color: #478b9b;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px #8fcbd477;
+  transition: 0.2s;
+}
+
+.ar-button:active {
+  transform: scale(0.95);
+}
+
+.ar-button img {
+  width: 28px;
+  height: 28px;
+}
+
+.note {
+  margin-top: 35px;
+  font-size: 12px;
+  color: #76aab5;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <h1>ノゾコードへようこそ！</h1>
+
+  <p class="message">
+    タップしてみてね♪
+  </p>
+
+  <a rel="ar"
+     href="./nozokodo.usdz"
+     class="ar-button">
+    <img
+      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23478b9b' d='M12 2 2 7v10l10 5 10-5V7zm0 2.3L18.9 8 12 11.5 5.1 8zM4 9.6l7 3.5v6.5l-7-3.5zm16 6.5-7 3.5v-6.5l7-3.5z'/%3E%3C/svg%3E"
+      alt="">
+    ARであそぶ！
+  </a>
+
+  <p class="note">
+    QRコードを読み取って、冒険をはじめよう！
+  </p>
+
+</div>
+</body>
+</html>
