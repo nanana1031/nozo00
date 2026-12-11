@@ -43,29 +43,17 @@ h1 {
   margin: 25px 0;
 }
 
-.ar-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 18px 38px;
-  border-radius: 50px;
-  background: white;
-  color: #478b9b;
-  text-decoration: none;
-  font-size: 18px;
-  font-weight: bold;
-  box-shadow: 0 5px 15px #8fcbd477;
+.ar-link img {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
   transition: 0.2s;
 }
 
-.ar-button:active {
+.ar-link:active img {
   transform: scale(0.95);
-}
-
-.ar-button img {
-  width: 28px;
-  height: 28px;
 }
 
 .note {
@@ -77,6 +65,7 @@ h1 {
 </head>
 
 <body>
+
 <div class="container">
 
   <h1>ノゾコードへようこそ！</h1>
@@ -85,13 +74,15 @@ h1 {
     タップしてみてね♪
   </p>
 
-  <a rel="ar"
-     href="./nozokodo.usdz"
-     class="ar-button">
+  <a
+    class="ar-link"
+    rel="ar"
+    href="./nozokodo01.usdz"
+  >
     <img
-      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23478b9b' d='M12 2 2 7v10l10 5 10-5V7zm0 2.3L18.9 8 12 11.5 5.1 8zM4 9.6l7 3.5v6.5l-7-3.5zm16 6.5-7 3.5v-6.5l7-3.5z'/%3E%3C/svg%3E"
-      alt="">
-    ARであそぶ！
+      alt="ARであそぶ！"
+      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='110' viewBox='0 0 480 110'%3E%3Crect x='5' y='5' width='470' height='100' rx='50' fill='white'/%3E%3Ctext x='240' y='68' font-size='34' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%23478b9b'%3EAR%E3%81%A7%E3%81%82%E3%81%9D%E3%81%B6%EF%BC%81%20%E2%9C%A8%3C/text%3E%3C/svg%3E"
+    >
   </a>
 
   <p class="note">
@@ -99,5 +90,6 @@ h1 {
   </p>
 
 </div>
+
 </body>
 </html>
